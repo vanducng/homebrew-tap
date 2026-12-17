@@ -5,15 +5,15 @@ class Rexboard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vanducng/rexboard/releases/download/v0.37.0/rexboard-v0.37.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5839565e8d45c9f7bbb0a9180d9c1f06fa989e5021f821152caaee5f9c35998c"
+      url "https://github.com/vanducng/rexboard/releases/download/v0.37.1/rexboard-v0.37.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c393002747ae6438e21b8bd912672b531cbaf0fec698ca4dcedaa16fac219484"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vanducng/rexboard/releases/download/v0.37.0/rexboard-v0.37.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88f4e40dc08111eccc8df314639f47b7fc9ab94b39cc6396767672a73a726b96"
+      url "https://github.com/vanducng/rexboard/releases/download/v0.37.1/rexboard-v0.37.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0567dc043256f9e2f2d30bff235ffb870813b73d1bbefbe047b8484ccd2fcf85"
     end
   end
 

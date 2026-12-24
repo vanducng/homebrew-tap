@@ -5,21 +5,21 @@
 class Miucr < Formula
   desc "Owned AI code-review CLI for humans and agents"
   homepage "https://github.com/vanducng/miu-cr"
-  version "0.92.5"
+  version "0.93.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vanducng/miu-cr/releases/download/v0.92.5/miucr_darwin_x86_64.tar.gz"
-      sha256 "f905ec355fe7c035f86ecee1ccc2389a60b3487a4d625aef804965dc0fb27006"
+      url "https://github.com/vanducng/miu-cr/releases/download/v0.93.0/miucr_darwin_x86_64.tar.gz"
+      sha256 "1e5562ddae6f83c6f210e6c5825821a968500768e24a7edf021e5ab094cbdf63"
 
       define_method(:install) do
         bin.install "miucr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vanducng/miu-cr/releases/download/v0.92.5/miucr_darwin_arm64.tar.gz"
-      sha256 "322b89f2bb78d5606160fbf88f0a8421fb11d26ce566361a906190a9c6cbecf5"
+      url "https://github.com/vanducng/miu-cr/releases/download/v0.93.0/miucr_darwin_arm64.tar.gz"
+      sha256 "a7f0adbc4df461e4ec7b7a6e7ecafd40e40e62652e13840633304edab87de32e"
 
       define_method(:install) do
         bin.install "miucr"
@@ -29,8 +29,8 @@ class Miucr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vanducng/miu-cr/releases/download/v0.92.5/miucr_linux_x86_64.tar.gz"
-      sha256 "ead96ed36f609b0ed12df689b4a00ca5ef010df8a58bb007b777cb6f53098dc0"
+      url "https://github.com/vanducng/miu-cr/releases/download/v0.93.0/miucr_linux_x86_64.tar.gz"
+      sha256 "b46719633304322e378da17cf976ccaa5f738246114cbbc8863e688e6b5e2cd0"
       define_method(:install) do
         bin.install "miucr"
       end
